@@ -1,5 +1,26 @@
 [
   {
+    "objectID": "posts/2026-05-03-data-story-1/index.html",
+    "href": "posts/2026-05-03-data-story-1/index.html",
+    "title": "Human Progress and Energy",
+    "section": "",
+    "text": "Human progress has been built off of energy infrastructure, and our current infrastructure relies mostly fossil fuels to produce electricity. This is problematic because it releases lots of greenhouses gasses which lead to environmental problems. It is also problematic because the global supply chains that provide fossil fuels are fragile. Read about how renewable energy sources can solve both of these problems here\nand check out the github repo here"
+  },
+  {
+    "objectID": "posts/2026-05-03-data-story-1/index.html#introduction",
+    "href": "posts/2026-05-03-data-story-1/index.html#introduction",
+    "title": "Human Progress and Energy",
+    "section": "Introduction",
+    "text": "Introduction\n\n\n\n\n\n\n\n\n\nSince 1950, human standard of living has increased drastically. On average, people are living longer and earning more money. This is due to…\n\nAdvances in medicine and healthcare\nAdvances in childbirth procedures\nAdvanced manufacturing\n\n…and much more. All this advancement and progress has come at a cost.\n\n\n\n\n\n\n\n\n\nThe industry required to fuel our lifestyles emit exponentially more CO2 every year. CO2 is a greenhouse gas, and thus an over abundance of it in our atmosphere can create positive feedback loops that threaten to destabilize global ecosystems, and even our agriculture. Many industries emit CO2, but the energy industry is by far the largest. As our energy use and carbon emissions increase, we need to be rethink how we produce and consume energy."
+  },
+  {
+    "objectID": "posts/2026-05-03-data-story-1/index.html#energy",
+    "href": "posts/2026-05-03-data-story-1/index.html#energy",
+    "title": "Human Progress and Energy",
+    "section": "Energy",
+    "text": "Energy\nCivilizations are defined by how they use energy, and human energy use is currently at an all time high. Three nations are particularly high in energy use, namely the USA, China, and India.\n\n\n\n\n\n\nblack dots represent countries total energy production for a year, lines trace the progression of standout countries\nThe USA became a manufacturing superpower in the first half of the 20th century. Since then it has outsourced much of its production, but still has heavy energy demands. China, and more recently India, have also increased their energy production for manufacturing. lets take a look at how there countries produce their energy.\n\n\n\n\n\n\nto look at an individual energy source, double click the source in the legend\nFrom the above graph it is evident that fossil fuels, especially coal, are the most common fuel sources for power plants. Coal is useful because it is abundant and cheep, however it releases more CO2 than any of the other fuels.\n\n\n\n\n\n\nFortunately, green energy sources like wind turbines and photovoltaics are becoming less and less expensive. As green energy prices continue to decrease, it becomes possible to replace old coal burning power plants with renewable energy sources. This will be critical because…\n\ndecreased greenhouse gas emissions\nenergy diversity and independence\n\nWith resent global conflicts like the Ukraine war and the Iran war, global energy supply lines were disrupted and caused economic problems in countries that had no part in the war. If these countries were able to switch to green renewable energy sources, these energy supply line disruptions wouldn’t be an issue. The use of renewable sources forces nations to diversify energy production which makes it more stable.\nBy switching to cheaper renewable energy sources, we can protect our economies from global disruptions, prevent environmental catastrophe cause by climate change, and still prosper in our high energy lifestyle."
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
@@ -7,11 +28,18 @@
     "text": "About this blog"
   },
   {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Declan’s Blog",
+    "section": "",
+    "text": "No matching items"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Declan’s Blog",
     "section": "",
-    "text": "Post With Code\n\n\n\n\n\n\nnews\n\n\ncode\n\n\nanalysis\n\n\n\n\n\n\n\n\n\nApr 21, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nApr 18, 2026\n\n\nTristan O’Malley\n\n\n\n\n\n\nNo matching items"
+    "text": "Welcome to my blog!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\nnews\n\n\ncode\n\n\nanalysis\n\n\n\n\n\n\n\n\n\nApr 21, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nApr 18, 2026\n\n\nTristan O’Malley\n\n\n\n\n\n\n\n\n\n\n\n\nHuman Progress and Energy\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFeb 10, 2026\n\n\nDeclan Oberlies\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "posts/post-with-code/index.html",
@@ -26,12 +54,5 @@
     "title": "Welcome To My Blog",
     "section": "",
     "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
-  },
-  {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Declan’s Blog",
-    "section": "",
-    "text": "No matching items"
   }
 ]

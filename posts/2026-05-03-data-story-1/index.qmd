@@ -1,0 +1,240 @@
+---
+title: "Human Progress and Energy"
+author: "Declan Oberlies"
+description: ""
+date: "2026-02-10"
+categories: [energy, Data storytelling, sustainable development]
+---
+
+Human progress has been built off of energy infrastructure, and our current infrastructure relies mostly fossil fuels to produce electricity. This is problematic because it releases lots of greenhouses gasses which lead to environmental problems. It is also problematic because the global supply chains that provide fossil fuels are fragile. Read to find out how renewable energy sources can solve both of these problems 
+
+and check out the github repo [here](https://github.com/Unicycle-Declan/energy)
+
+```{r Library, echo=FALSE, message=FALSE, warning=FALSE}
+library(readr)
+library(dplyr)
+library(ggplot2)
+library(knitr)
+library(plotly)
+```
+
+```{r load datasets, echo=FALSE, warning=FALSE, message=FALSE}
+# energy ----
+energy <- read_csv("/Users/declanoberlies/Repos/Unicycle-Declan.github.io/posts/2026-05-03-data-story-1/data/IRENA data.csv", skip = 1)
+
+# gapminder ----
+library(gapminder)
+
+# carbon ----
+url <- 'https://nyc3.digitaloceanspaces.com/owid-public/data/co2/owid-co2-data.csv'
+  carbon <-
+  read_csv(url) 
+  
+# econ ----
+url <- 'https://raw.githubusercontent.com/ericmkeen/sewanee_esus/master/02_energy_sector/levelized-cost-of-energy.csv'
+econ <- 
+  read_csv(url)
+```
+
+## Introduction
+
+```{r fig.1, echo=FALSE, warning=FALSE, message=FALSE}
+# Create summary data
+fig_1_data <- gapminder %>%
+  group_by(year) %>%
+  summarize(
+    mean_lifeExp = mean(lifeExp, na.rm = TRUE),
+    mean_gdpPercap = mean(gdpPercap, na.rm = TRUE),
+    .groups = "drop"
+  )
+
+# Calculate scale factor
+scale_factor <- max(fig_1_data$mean_gdpPercap) / (max(fig_1_data$mean_lifeExp) + 10)
+
+# Make graph
+ggplot(fig_1_data, aes(x = year)) +
+  geom_path(aes(y = mean_lifeExp), 
+            color = "green", 
+            size = 1) +
+  geom_path(aes(y = mean_gdpPercap / scale_factor), 
+            color = "orange", 
+            size = 1) +
+  scale_y_continuous(
+    name = "Mean Life Expectancy (green)",
+    sec.axis = sec_axis(
+      ~ . * scale_factor,
+      name = "Mean GDP Per Capita in USD (orange)"
+    )
+  ) +
+  labs(
+    title = "Human Progress",
+    subtitle = "Advances in human standard of living since 1950",
+    x = " "
+  ) +
+  theme_minimal() +
+  theme(
+    plot.title = element_text(face = "bold", size = 14),
+    axis.title = element_text(size = 11)
+  )
+```
+
+Since 1950, human standard of living has increased drastically. On average, people are living longer and earning more money. This is due to...
+
+-   Advances in medicine and healthcare
+
+-   Advances in childbirth procedures
+
+-   Advanced manufacturing
+
+...and much more. All this advancement and progress has come at a cost.
+
+```{r echo=FALSE, message=FALSE, warning=FALSE}
+# Funnel dataset
+fig_2data <- 
+  carbon %>%
+  filter(country == "World") %>%
+  group_by(year) %>%
+  summarise(
+    totalCO2 = sum(cumulative_co2, na.rm = TRUE),
+    .groups = "drop"
+  )
+
+#View(fig_2data)
+
+## Make graph
+ggplot(fig_2data,
+       aes(x = year, 
+           y = totalCO2/1000)) +
+  geom_point( size = .2) +
+  geom_vline(xintercept = 1821, lty = 2.5 ) +
+  annotate( geom = 'text',
+            1816, 1000, angle = 90, label = 'first electric motor ') +
+  geom_vline(xintercept = 1859, lty = 2.5 ) +
+  annotate( geom = 'text',
+            1854, 1000, angle = 90, label = 'first oil well ') +
+  geom_vline(xintercept = 1882, lty = 2.5 ) +
+  annotate( geom = 'text',
+            1877, 1000, angle = 90, label = 'first power grid') +
+  geom_vline(xintercept = 1950, lty = 2.5 ) +
+  annotate( geom = 'text',
+            1945, 1000, angle = 90, label = 'comericial plastic popularized') +
+  labs(title = "Exponential Progress and Exponential Consiquences",
+       y = "total CO2 emmited (thousands of tons)",
+       x = " ") +
+  theme_minimal()
+
+```
+
+The industry required to fuel our lifestyles emit exponentially more CO~2~ every year. CO~2~ is a greenhouse gas, and thus an over abundance of it in our atmosphere can create positive feedback loops that threaten to destabilize global ecosystems, and even our agriculture. Many industries emit CO~2~, but the energy industry is by far the largest. As our energy use and carbon emissions increase, we need to be rethink how we produce and consume energy.
+
+## Energy
+
+Civilizations are defined by how they use energy, and human energy use is currently at an all time high. Three nations are particularly high in energy use, namely the USA, China, and India.
+
+```{r echo=FALSE, message=FALSE, warning=FALSE}
+# Funnel dataset
+fig_3data <- 
+  data.frame(
+    energy %>% 
+      group_by(`Country/area`, Year) %>%
+      summarize(total_energy = sum(as.numeric(`Electricity statistics`), na.rm = TRUE))) %>%
+  filter(Year != 2024) %>%
+  mutate(total_energy = total_energy/1000000)
+
+fig_3trace <- 
+  fig_3data %>%
+  filter(Country.area %in% c('United States of America (the)', 'China', 'India')) %>%
+  rename(Country = Country.area) 
+
+# Make a graph
+fig.3 <-
+  ggplot(fig_3data %>% group_by(Country.area),
+       aes( x = Year,
+            y = total_energy)
+       )+
+  geom_point() +
+  geom_path(data = fig_3trace, 
+            aes(color = Country), 
+            size =1
+            ) +
+  labs(title = "Energetic Nations", 
+       y = "Total Energy (millions of GWh)",
+       x = " "
+       )
+
+# Make an interactive graph
+ggplotly(fig.3)
+
+```
+
+*black dots represent countries total energy production for a year, lines trace the progression of standout countries*
+
+The USA became a manufacturing superpower in the first half of the 20th century. Since then it has outsourced much of its production, but still has heavy energy demands. China, and more recently India, have also increased their energy production for manufacturing. lets take a look at how there countries produce their energy.
+
+```{r ,fig.width=14, fig.height=10, out.width="100%", echo=FALSE, message=FALSE, warning=FALSE}
+# Funnel datset
+fig_4data <- 
+  energy %>%
+  filter(
+    `Country/area` %in% c('United States of America (the)', 'China', 'India'),
+    Technology != "Total renewable", 
+    Technology != "Total non-renewable"
+         ) %>%
+  mutate(`Electricity statistics` = 
+           as.numeric(na_if(`Electricity statistics`,"-")),
+         `Electricity Generated` = `Electricity statistics`/1000000) %>%
+  rename(Source = Technology)
+
+# Make a graph
+fig.4 <- 
+  ggplot(fig_4data,
+       aes(x = Year,
+           y = `Electricity Generated`,
+           fill = Source
+           )
+       ) +
+  geom_area() +
+  facet_wrap(~`Country/area`, 
+             nrow = 3
+             ) +
+  scale_y_continuous( breaks = c(1, 3,5)
+                      ) +
+  labs( title = "Energy Source Breakdown",
+        y = "Electricity Generation (millions of GWh)"
+        ) 
+
+# Make an interactive graph
+ggplotly(fig.4)
+  
+```
+
+*to look at an individual energy source, double click the source in the legend*
+
+From the above graph it is evident that fossil fuels, especially coal, are the most common fuel sources for power plants. Coal is useful because it is abundant and cheep, however it releases more CO~2~ than any of the other fuels.
+
+```{r echo=FALSE, message=FALSE, warning=FALSE}
+
+ggplotly(ggplot(econ,
+       aes(x = year, 
+           y = cost,
+           color = source)
+       ) +
+  geom_point() +
+  geom_hline(yintercept = 0.05, lty = 2) +
+  geom_hline(yintercept = 0.18, lty = 2) +
+  annotate(geom= 'text',
+           x=1990, 0.1, size = 5, label = 'Range of fossil\n fule costs')
+  )
+
+```
+
+Fortunately, green energy sources like wind turbines and photovoltaics are becoming less and less expensive. As green energy prices continue to decrease, it becomes possible to replace old coal burning power plants with renewable energy sources. This will be critical because...
+
+1. decreased greenhouse gas emissions
+
+2. energy diversity and independence
+
+With resent global conflicts like the Ukraine war and the Iran war, global energy supply lines were disrupted and caused economic problems in countries that had no part in the war. If these countries were able to switch to green renewable energy sources, these energy supply line disruptions wouldn't be an issue. The use of renewable sources forces nations to diversify energy production which makes it more stable. 
+
+By switching to cheaper renewable energy sources, we can protect our economies from global disruptions, prevent environmental catastrophe cause by climate change, and still prosper in our high energy lifestyle. 
+
