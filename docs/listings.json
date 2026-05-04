@@ -1,14 +1,13 @@
 [
   {
-    "listing": "/blog/index.html",
-    "items": []
-  },
-  {
     "listing": "/index.html",
     "items": [
-      "/posts/post-with-code/index.html",
-      "/posts/welcome/index.html",
+      "/posts/2026-05-03-data-story-2/index.html",
       "/posts/2026-05-03-data-story-1/index.html"
     ]
+  },
+  {
+    "listing": "/blog/index.html",
+    "items": []
   }
 ]

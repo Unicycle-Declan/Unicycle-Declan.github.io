@@ -1,5 +1,19 @@
 [
   {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Declan’s Blog",
+    "section": "",
+    "text": "Welcome to my blog!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ndata story 2\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMay 3, 2026\n\n\nDeclan Obelries\n\n\n\n\n\n\n\n\n\n\n\n\nHuman Progress and Energy\n\n\n\n\n\n\nenergy\n\n\nData storytelling\n\n\nsustainable development\n\n\n\n\n\n\n\n\n\nFeb 10, 2026\n\n\nDeclan Oberlies\n\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "posts/2026-05-03-data-story-1/index.html",
     "href": "posts/2026-05-03-data-story-1/index.html",
     "title": "Human Progress and Energy",
@@ -21,38 +35,10 @@
     "text": "Energy\nCivilizations are defined by how they use energy, and human energy use is currently at an all time high. Three nations are particularly high in energy use, namely the USA, China, and India.\n\n\n\n\n\n\nblack dots represent countries total energy production for a year, lines trace the progression of standout countries\nThe USA became a manufacturing superpower in the first half of the 20th century. Since then it has outsourced much of its production, but still has heavy energy demands. China, and more recently India, have also increased their energy production for manufacturing. lets take a look at how there countries produce their energy.\n\n\n\n\n\n\nto look at an individual energy source, double click the source in the legend\nFrom the above graph it is evident that fossil fuels, especially coal, are the most common fuel sources for power plants. Coal is useful because it is abundant and cheep, however it releases more CO2 than any of the other fuels.\n\n\n\n\n\n\nFortunately, green energy sources like wind turbines and photovoltaics are becoming less and less expensive. As green energy prices continue to decrease, it becomes possible to replace old coal burning power plants with renewable energy sources. This will be critical because…\n\ndecreased greenhouse gas emissions\nenergy diversity and independence\n\nWith resent global conflicts like the Ukraine war and the Iran war, global energy supply lines were disrupted and caused economic problems in countries that had no part in the war. If these countries were able to switch to green renewable energy sources, these energy supply line disruptions wouldn’t be an issue. The use of renewable sources forces nations to diversify energy production which makes it more stable.\nBy switching to cheaper renewable energy sources, we can protect our economies from global disruptions, prevent environmental catastrophe cause by climate change, and still prosper in our high energy lifestyle."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this blog"
-  },
-  {
     "objectID": "blog/index.html",
     "href": "blog/index.html",
     "title": "Declan’s Blog",
     "section": "",
     "text": "No matching items"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Declan’s Blog",
-    "section": "",
-    "text": "Welcome to my blog!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\nnews\n\n\ncode\n\n\nanalysis\n\n\n\n\n\n\n\n\n\nApr 21, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nApr 18, 2026\n\n\nTristan O’Malley\n\n\n\n\n\n\n\n\n\n\n\n\nHuman Progress and Energy\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFeb 10, 2026\n\n\nDeclan Oberlies\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "posts/post-with-code/index.html",
-    "href": "posts/post-with-code/index.html",
-    "title": "Post With Code",
-    "section": "",
-    "text": "This is a post with executable code.\n\n1 + 1\n\n[1] 2"
-  },
-  {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome To My Blog",
-    "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
   }
 ]
