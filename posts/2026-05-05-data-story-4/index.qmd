@@ -1,0 +1,11 @@
+---
+title: "Sewanee weather & climate change"
+author: "Declan Oberlies"
+description: ""
+date: "2026-04-016"
+categories: [Weather, Sewanee, Data storytelling, Video, R, Shiny]
+---
+
+[![Click on the image to watch a video of the datastory](thumbnail.jpg)](https://drive.google.com/file/d/1_5VvncC61DNvQ-S1GQkG9KXL4D09Wp1E/view)
+
+Watch the video to learn how weather patterns in Sewanee, TN are being effected by climate change or explore the data for you self by ussing the shiny app in the [github repo](https://github.com/Unicycle-Declan/data_story_4)

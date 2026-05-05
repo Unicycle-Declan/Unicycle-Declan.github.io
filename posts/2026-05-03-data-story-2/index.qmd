@@ -3,7 +3,7 @@ title: "Food Sustainability"
 author: "Declan Obelries"
 description: ""
 date: "2026-03-03"
-categories: [Food Sustainability, Data storytelling, sustainable development]
+categories: [Food Sustainability, Data storytelling, sustainable development, R]
 ---
 
 [![image via earth.com](thumbnail.jpg){fig-alt="image of a grain field"}](https://www.earth.com/news/increase-crop-growth-feed-population/)

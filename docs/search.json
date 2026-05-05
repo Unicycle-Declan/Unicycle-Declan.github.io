@@ -11,7 +11,7 @@
     "href": "index.html",
     "title": "Declan’s Blog",
     "section": "",
-    "text": "Welcome to my blog!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWater is Life\n\n\n\n\n\n\nWater\n\n\nData storytelling\n\n\nsustainable development\n\n\n\n\n\n\n\n\n\nMay 5, 2026\n\n\nDeclan Obelries\n\n\n\n\n\n\n\n\n\n\n\n\nFood Sustainability\n\n\n\n\n\n\nFood Sustainability\n\n\nData storytelling\n\n\nsustainable development\n\n\n\n\n\n\n\n\n\nMar 3, 2026\n\n\nDeclan Obelries\n\n\n\n\n\n\n\n\n\n\n\n\nHuman Progress and Energy\n\n\n\n\n\n\nenergy\n\n\nData storytelling\n\n\nsustainable development\n\n\n\n\n\n\n\n\n\nFeb 10, 2026\n\n\nDeclan Oberlies\n\n\n\n\n\n\nNo matching items"
+    "text": "Welcome to my blog!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSewanee weather & climate change\n\n\n\n\n\n\nWeather\n\n\nSewanee\n\n\nData storytelling\n\n\nVideo\n\n\nR\n\n\nShiny\n\n\n\n\n\n\n\n\n\nApr 16, 2026\n\n\nDeclan Oberlies\n\n\n\n\n\n\n\n\n\n\n\n\nWater is Life\n\n\n\n\n\n\nWater\n\n\nData storytelling\n\n\nsustainable development\n\n\nBookdown\n\n\n\n\n\n\n\n\n\nApr 9, 2026\n\n\nDeclan Obelries\n\n\n\n\n\n\n\n\n\n\n\n\nFood Sustainability\n\n\n\n\n\n\nFood Sustainability\n\n\nData storytelling\n\n\nsustainable development\n\n\nR\n\n\n\n\n\n\n\n\n\nMar 3, 2026\n\n\nDeclan Obelries\n\n\n\n\n\n\n\n\n\n\n\n\nHuman Progress and Energy\n\n\n\n\n\n\nenergy\n\n\nData storytelling\n\n\nsustainable development\n\n\nR\n\n\n\n\n\n\n\n\n\nFeb 10, 2026\n\n\nDeclan Oberlies\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "posts/2026-05-03-data-story-2/index.html",
@@ -110,5 +110,12 @@
     "title": "Water is Life",
     "section": "Water is Life",
     "text": "Water is Life\n\nIntroduction\nContaminants\nSociety and water\nThe way forward\nReferences"
+  },
+  {
+    "objectID": "posts/2026-05-05-data-story-4/index.html",
+    "href": "posts/2026-05-05-data-story-4/index.html",
+    "title": "Sewanee weather & climate change",
+    "section": "",
+    "text": "Click on the image to watch a video of the datastory\n\n\nWatch the video to learn how weather patterns in Sewanee, TN are being effected by climate change or explore the data for you self by ussing the shiny app in the github repo"
   }
 ]

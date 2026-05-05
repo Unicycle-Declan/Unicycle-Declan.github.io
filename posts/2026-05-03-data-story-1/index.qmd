@@ -3,7 +3,7 @@ title: "Human Progress and Energy"
 author: "Declan Oberlies"
 description: ""
 date: "2026-02-10"
-categories: [energy, Data storytelling, sustainable development]
+categories: [energy, Data storytelling, sustainable development, R]
 ---
 
 Human progress has been built off of energy infrastructure, and our current infrastructure relies mostly fossil fuels to produce electricity. This is problematic because it releases lots of greenhouses gasses which lead to environmental problems. It is also problematic because the global supply chains that provide fossil fuels are fragile. Read to find out how renewable energy sources can solve both of these problems

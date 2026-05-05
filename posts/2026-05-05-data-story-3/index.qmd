@@ -2,8 +2,8 @@
 title: "Water is Life"
 author: "Declan Obelries"
 description: ""
-date: "2026-05-05"
-categories: [Water, Data storytelling, sustainable development]
+date: "2026-04-09"
+categories: [Water, Data storytelling, sustainable development, Bookdown]
 ---
 
 [![Image via Trout55/Getty Images from howstuffworks](thumbnail.jpg){fig-alt="image of water"}](https://science.howstuffworks.com/environmental/earth/geophysics/h2o.htm)
@@ -13,6 +13,8 @@ Imagine this: You are stranded alone in the middle of the wilderness. You are hu
 read about problums and solutions with water bellow or [here](https://unicycle-declan.github.io/Water_is_Life/index.html)
 
 and check out the github repo [here](https://github.com/Unicycle-Declan/Water_is_Life)
+
+&nbsp;
 
 ## Water is Life
 
