@@ -6,7 +6,7 @@ date: "2026-02-10"
 categories: [energy, Data storytelling, sustainable development]
 ---
 
-Human progress has been built off of energy infrastructure, and our current infrastructure relies mostly fossil fuels to produce electricity. This is problematic because it releases lots of greenhouses gasses which lead to environmental problems. It is also problematic because the global supply chains that provide fossil fuels are fragile. Read to find out how renewable energy sources can solve both of these problems 
+Human progress has been built off of energy infrastructure, and our current infrastructure relies mostly fossil fuels to produce electricity. This is problematic because it releases lots of greenhouses gasses which lead to environmental problems. It is also problematic because the global supply chains that provide fossil fuels are fragile. Read to find out how renewable energy sources can solve both of these problems
 
 and check out the github repo [here](https://github.com/Unicycle-Declan/energy)
 
@@ -230,11 +230,10 @@ ggplotly(ggplot(econ,
 
 Fortunately, green energy sources like wind turbines and photovoltaics are becoming less and less expensive. As green energy prices continue to decrease, it becomes possible to replace old coal burning power plants with renewable energy sources. This will be critical because...
 
-1. decreased greenhouse gas emissions
+1.  decreased greenhouse gas emissions
 
-2. energy diversity and independence
+2.  energy diversity and independence
 
-With resent global conflicts like the Ukraine war and the Iran war, global energy supply lines were disrupted and caused economic problems in countries that had no part in the war. If these countries were able to switch to green renewable energy sources, these energy supply line disruptions wouldn't be an issue. The use of renewable sources forces nations to diversify energy production which makes it more stable. 
+With resent global conflicts like the Ukraine war and the Iran war, global energy supply lines were disrupted and caused economic problems in countries that had no part in the war. If these countries were able to switch to green renewable energy sources, these energy supply line disruptions wouldn't be an issue. The use of renewable sources forces nations to diversify energy production which makes it more stable.
 
-By switching to cheaper renewable energy sources, we can protect our economies from global disruptions, prevent environmental catastrophe cause by climate change, and still prosper in our high energy lifestyle. 
-
+By switching to cheaper renewable energy sources, we can protect our economies from global disruptions, prevent environmental catastrophe cause by climate change, and still prosper in our high energy lifestyle.

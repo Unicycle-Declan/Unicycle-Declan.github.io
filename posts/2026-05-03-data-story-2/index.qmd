@@ -1,7 +1,13 @@
 ---
-title: "data story 2"
+title: "Food Sustainability"
 author: "Declan Obelries"
 description: ""
-date: "2026-05-03"
-categories: []
+date: "2026-03-03"
+categories: [Food Sustainability, Data storytelling, sustainable development]
 ---
+
+[![image via earth.com](thumbnail.jpg){fig-alt="image of a grain field"}](https://www.earth.com/news/increase-crop-growth-feed-population/)
+
+This slide show investigates sustainable development goal (SDG) 2, ending hunger. It will present ways to meet that goal, and how certain countries could be used as a model for sustainable agricultural development. View the complete slide show [here](https://unicycle-declan.github.io/Food_Sustainability/#1)
+
+and check out the github repo [here](https://github.com/Unicycle-Declan/Food_Sustainability)
