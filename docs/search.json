@@ -2,9 +2,9 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "About the author",
     "section": "",
-    "text": "About this blog"
+    "text": "I am a Natural Resource major at Sewanee: The university of the South. This blog is the result of a semesters worth of analyzing data with R. Over the semester I made 5 data stories about various topics of my interest such as forestry, hydrology, and sustainable development. I hope to continue to use my data analyzing and storytelling skills in the future to help answer scientific question and make informed decisions."
   },
   {
     "objectID": "index.html",
@@ -14,11 +14,39 @@
     "text": "Welcome to my blog!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nArundinaria Wetland Success\n\n\n\n\n\n\nForestry\n\n\nData storytelling\n\n\nSewanee\n\n\nR\n\n\nShiny\n\n\nVideo\n\n\n\n\n\n\n\n\n\nApr 23, 2026\n\n\nDeclan Oberlies, Oakley Griffin, Adelina Willett\n\n\n\n\n\n\n\n\n\n\n\n\nSewanee weather & climate change\n\n\n\n\n\n\nWeather\n\n\nSewanee\n\n\nData storytelling\n\n\nVideo\n\n\nR\n\n\nShiny\n\n\n\n\n\n\n\n\n\nApr 16, 2026\n\n\nDeclan Oberlies\n\n\n\n\n\n\n\n\n\n\n\n\nWater is Life\n\n\n\n\n\n\nWater\n\n\nData storytelling\n\n\nsustainable development\n\n\nBookdown\n\n\n\n\n\n\n\n\n\nApr 9, 2026\n\n\nDeclan Obelries\n\n\n\n\n\n\n\n\n\n\n\n\nFood Sustainability\n\n\n\n\n\n\nFood Sustainability\n\n\nData storytelling\n\n\nsustainable development\n\n\nR\n\n\n\n\n\n\n\n\n\nMar 3, 2026\n\n\nDeclan Obelries\n\n\n\n\n\n\n\n\n\n\n\n\nHuman Progress and Energy\n\n\n\n\n\n\nenergy\n\n\nData storytelling\n\n\nsustainable development\n\n\nR\n\n\n\n\n\n\n\n\n\nFeb 10, 2026\n\n\nDeclan Oberlies\n\n\n\n\n\n\nNo matching items"
   },
   {
+    "objectID": "posts/2026-05-05-data-story-5/index.html",
+    "href": "posts/2026-05-05-data-story-5/index.html",
+    "title": "Arundinaria Wetland Success",
+    "section": "",
+    "text": "Video explaining how Shiny app was used to facilitate data collection\n\n\nThis study evaluates restoration efforts in Compartment 60 on the Domain of the University of the South in Sewanee, Tennessee, focusing on hill cane (Arundinaria appalachiana) and planted shortleaf pine (Pinus echinata). The site was shelterwood harvested in 2019, with prescribed burning applied in surrounding areas in 2025 to promote regeneration. Data were collected on overstory structure including tree height, basal area, and trees per acre, along with hill cane coverage and clump size and shortleaf pine growth. Correlation analyses showed that overstory variables had little to no relationship with hill cane coverage, indicating that canopy manipulation did not significantly influence its success. Observations suggested that hill cane may be more affected by soil and moisture conditions rather than overstory conditions. In contrast, shortleaf pine showed strong early survival and growth following planting. Overall, restoration efforts were unsuccessful at promoting hill cane through overstory manipulation but have been successful so far for shortleaf pine establishment.\nRead the full study here\nand check out the github repo here"
+  },
+  {
+    "objectID": "posts/2026-05-05-data-story-3/index.html",
+    "href": "posts/2026-05-05-data-story-3/index.html",
+    "title": "Water is Life",
+    "section": "",
+    "text": "Image via Trout55/Getty Images from howstuffworks\nImagine this: You are stranded alone in the middle of the wilderness. You are hundreds of miles from civilization and you have nothing except for the clothes on your body, and no way to contact help. What is the first thing that you would do? Would you start looking for food? Would you try to construct a shelter, or start a fire? Would you just give up and wait to die? If you were smart, you would begin by searching for water, because water is life.\nread about problums and solutions with water bellow or here\nand check out the github repo here"
+  },
+  {
+    "objectID": "posts/2026-05-05-data-story-3/index.html#water-is-life",
+    "href": "posts/2026-05-05-data-story-3/index.html#water-is-life",
+    "title": "Water is Life",
+    "section": "Water is Life",
+    "text": "Water is Life\n\nIntroduction\nContaminants\nSociety and water\nThe way forward\nReferences"
+  },
+  {
     "objectID": "posts/2026-05-03-data-story-2/index.html",
     "href": "posts/2026-05-03-data-story-2/index.html",
     "title": "Food Sustainability",
     "section": "",
     "text": "image via earth.com\n\n\nThis slide show investigates sustainable development goal (SDG) 2, ending hunger. It will present ways to meet that goal, and how certain countries could be used as a model for sustainable agricultural development. View the complete slide show here\nand check out the github repo here"
+  },
+  {
+    "objectID": "posts/2026-05-05-data-story-4/index.html",
+    "href": "posts/2026-05-05-data-story-4/index.html",
+    "title": "Sewanee weather & climate change",
+    "section": "",
+    "text": "Click on the image to watch a video of the datastory\n\n\nWatch the video to learn how weather patterns in Sewanee, TN are being effected by climate change or explore the data for you self by ussing the shiny app in the github repo"
   },
   {
     "objectID": "posts/2026-05-03-data-story-1/index.html",
@@ -47,82 +75,5 @@
     "title": "Declan’s Blog",
     "section": "",
     "text": "No matching items"
-  },
-  {
-    "objectID": "posts/2026-05-05-data-story-3/index.html",
-    "href": "posts/2026-05-05-data-story-3/index.html",
-    "title": "Water is Life",
-    "section": "",
-    "text": "Image via Trout55/Getty Images from howstuffworks\nImagine this: You are stranded alone in the middle of the wilderness. You are hundreds of miles from civilization and you have nothing except for the clothes on your body, and no way to contact help. What is the first thing that you would do? Would you start looking for food? Would you try to construct a shelter, or start a fire? Would you just give up and wait to die? If you were smart, you would begin by searching for water, because water is life.\nread about problums and solutions with water bellow or here\nand check out the github repo here"
-  },
-  {
-    "objectID": "posts/2026-05-05-data-story-3/index.html#germs",
-    "href": "posts/2026-05-05-data-story-3/index.html#germs",
-    "title": "data story 3",
-    "section": "Germs",
-    "text": "Germs\nAll water is contaminated to some degree, but an estimated 1.7 billion people are drinking from water contaminated with faeces. Bacteria that persist in the faecal matter cause sicknesses like cholera, diarrhea, and dysentery. As simple as these sicknesses are, they can kill a man in a matter of days, and are especially deadly to children.(2) They are known to kill around one million people a year.(1) Too put this in perspective, more people die from these water born diseases in a single year than the entire american civil war, all because waste water isn’t treated or separated from drinking water. (3) The worst part about it is that these diseases are entirely treatable, but many of the same places that lack waste water treatment, also lack access to proper medical facilities. Even in countries with sophisticated water treatment like the USA, 1 in 300 people still get sick from their water. (4)"
-  },
-  {
-    "objectID": "posts/2026-05-05-data-story-3/index.html#toxins",
-    "href": "posts/2026-05-05-data-story-3/index.html#toxins",
-    "title": "data story 3",
-    "section": "Toxins",
-    "text": "Toxins\nOutside of germs, there are many other contaminants that plague water. These toxins include metals, petroleum products, drugs medical or otherwise, PFOS, fertilizers, and more. Some of these can directly lead to mortality such as the toxic metal arsenic or nitrogen fertilizers that can cause blue baby syndrome. Others are carcinogens such as many of the metals and PFOS that don’t kill you instantly but cause cancer later down the line. Still others such as drugs or the metal lead are associated with developmental disorders in children. Lastly microplastics, while not being directly toxic, bind to the existing contaminants in the water and serve as a vehicle to concentrate the agents of contamination. While some of these toxins like lead and arsenic exist naturally in some water sources, most of these contaminants are introduced from industrial processes. If we want safe drinking water, we need to develop infrastructure and government regulations to treat waste water for both faecal matter and industrial toxins."
-  },
-  {
-    "objectID": "posts/2026-05-05-data-story-3/index.html#introduction",
-    "href": "posts/2026-05-05-data-story-3/index.html#introduction",
-    "title": "Water is Life",
-    "section": "Introduction",
-    "text": "Introduction\nWater is a very simple molecule. Just two hydrogen atoms bonded to a single oxygen atom; but when many of the water molecules interact with each other, amazing things can happen. Life first emerged from the sea because the ocean water holds and transports the very nutrients that basic life needs to form. As life evolved onto land, we did not leave the ocean, we took the ocean with us. The first vascular land plants evolved by being able to bring water up to create a mini ocean in their leaves. The first land animals evolved by being able to carry water with them like a mini ocean in their internal organs. The first reptiles were able to move further inland by holding water in their hard shelled eggs, so that their offspring could be born from the sea.\nMany accredit the advancements of man to fire, but in truth our societies were forged not in fire but in water. The first human civilizations emerged when they discovered how to irrigate, to bring water to their crops. The largest empire rose because they discovered how to turn water into steam, and how to use the steam to power machinery. The greatest economies are able to keep food costs low, because they found a way to drill into the earth and irrigate otherwise arid lands. The most advanced electrical generator yet, the Nuclear reactor, uses a special kind of water to catalyze and regulate its reaction. The most powerful tool of the century, AI, needs water to regulate temperature. Even the rockets that will take man to the final frontier, are all powered essentially by water.\nWater is life, and if we want a better life for ourselves and our people, it starts with better access to water."
-  },
-  {
-    "objectID": "posts/2026-05-05-data-story-3/index.html#contaminants",
-    "href": "posts/2026-05-05-data-story-3/index.html#contaminants",
-    "title": "Water is Life",
-    "section": "Contaminants",
-    "text": "Contaminants\nUnfortunately, many people don’t have easy access to potable water. Roughly a quarter of the world’s population, 2 billion people, rely on a water source that is either contaminated, unreliable, too far away, or a combination of the three. Of these three factors, contaminants are the deadliest.(1)\n\nGerms\nAll water is contaminated to some degree, but an estimated 1.7 billion people are drinking from water contaminated with faeces. Bacteria that persist in the faecal matter cause sicknesses like cholera, diarrhea, and dysentery. As simple as these sicknesses are, they can kill a man in a matter of days, and are especially deadly to children.(2) They are known to kill around one million people a year.(1) Too put this in perspective, more people die from these water born diseases in a single year than the entire american civil war, all because waste water isn’t treated or separated from drinking water. (3) The worst part about it is that these diseases are entirely treatable, but many of the same places that lack waste water treatment, also lack access to proper medical facilities. Even in countries with sophisticated water treatment like the USA, 1 in 300 people still get sick from their water. (4)\n\n\nToxins\nOutside of germs, there are many other contaminants that plague water. These toxins include metals, petroleum products, drugs medical or otherwise, PFOS, fertilizers, and more. Some of these can directly lead to mortality such as the toxic metal arsenic or nitrogen fertilizers that can cause blue baby syndrome. Others are carcinogens such as many of the metals and PFOS that don’t kill you instantly but cause cancer later down the line. Still others such as drugs or the metal lead are associated with developmental disorders in children. Lastly microplastics, while not being directly toxic, bind to the existing contaminants in the water and serve as a vehicle to concentrate the agents of contamination. While some of these toxins like lead and arsenic exist naturally in some water sources, most of these contaminants are introduced from industrial processes. If we want safe drinking water, we need to develop infrastructure and government regulations to treat waste water for both faecal matter and industrial toxins."
-  },
-  {
-    "objectID": "posts/2026-05-05-data-story-3/index.html#society-and-water",
-    "href": "posts/2026-05-05-data-story-3/index.html#society-and-water",
-    "title": "Water is Life",
-    "section": "Society and water",
-    "text": "Society and water\nWhile contaminants can cause physical health problems, insufficient water supply can cause societal problems. Globally, 1.8 billion people have to travel outside their home to get water. (6) fetching water takes time, and thus that is less time that these people could be spending working or getting educated. Fetching water is a job usually reserved for women and children. If children are working to bring home water, they will not have a chance to attend school which can cause generational ignorance, and perpetuating poverty. This also creates a gender barrier between men and women which goes against SDG 5. (7)\nWater availability has implications beyond household dynamics. As mentioned in the introduction, water is used in everything from agriculture to power generation. Therefore, most problems come down to water availability. Countries that have more water have better economies and more stable governments. Try to think of a powerful nation that doesn’t have lots of water. Can you think of any? Even the appearingly dry powerhouse Saudi Arabia has vast aquifers that keep them hydrated (at least for now)(8). Countries that are less developed are often riddled with water related problems that hold them down. Most famines are really caused by droughts, and thus their death tool can be attributed to water scarcity. When water is scarce, people wash their hands less frequently and contagious disease spreads more easily. Many areas rely on hydropower, and so the electrical grid is compromised when water levels fall. All these problems will continue to worsen as climate change dries our lakes and melts ice caps, and as we use up all the water from our aquifers. As nations dry up poverty, violence, and sickness will follow. All these problems seem grim, but there is a way forward."
-  },
-  {
-    "objectID": "posts/2026-05-05-data-story-3/index.html#the-way-forward",
-    "href": "posts/2026-05-05-data-story-3/index.html#the-way-forward",
-    "title": "Water is Life",
-    "section": "The way forward",
-    "text": "The way forward\nEarlier I asked you if you could think of any powerful countries that don’t have good access to water. Like you, I originally thought that there were none, but I was wrong. While poking through some water data sets (9) I came across an interesting data point. In 2022 the nation of Kuwait withdraws 38.5 times more freshwater than what they could sustainably withdraw. If they were truly withdrawing this much water consistently then they would surely have run dry years ago, but sure enough they had been withdrawing comparable amounts for over 20 years! At first I thought that it must have been a typo, but then I dug into it. Kuwait is a small nation situated on the Persian gulf, with very little freshwater to draw from. They do however have a massive sea that they could drink from if they could find a way to remove the salt, and that’s exactly what they did.\nKuwait is able to provide water to its people through desalination plants that remove salt by distillation or reverse osmosis, and they’re not the only ones doing it. (10) The neighboring nations of Qatar, Saudi Arabia, and the UAE are using the same technology to purify the saline seawater. As genius as this strategy is, it is also very energy intensive. Energy however is of no scarcity in these countries, since they lie atop massive oil reserves. As energy generating technology and infrastructure advance in the coming decades, this same desalinization technology will be available to more and more coastal countries. While water sanitation will still remain an issue, water scarcity will no longer be one, and ample water availability will help resolve many issues. I started this story talking about how life emerged from the oceans, and so as we confront the issue of fresh water scarcity we can look back to the ocean for our solutions."
-  },
-  {
-    "objectID": "posts/2026-05-05-data-story-3/index.html#references",
-    "href": "posts/2026-05-05-data-story-3/index.html#references",
-    "title": "Water is Life",
-    "section": "References",
-    "text": "References\n\nWHO, Drinking-water, 09/13/2023\nWorld Vision, Waterborne Diease, 07/04/2021\nAmerican Battlefield Trust, Civil War Casualties, 09/15/2023\nCDC, Drinking Water Facts and Stats, 08/06/2024\nKnoll, Personal Communication, 04/08/2026\nWHO, Women and girls bear brunt of water and sanitation crisis, 07/06/2023\nUN, SDG 5, 2025\nNASA, Desert Crops Thrive as Aquifer Sinks, 12/14/2019\nOur World in Data, Freshwater withdrawals as a share of internal resources, 10/29/2025\nKhanzada, N.K., Al-Juboori, R.A., Ibrahim, Y. et al. Desalination and the Middle East: research, practices, implications, and prospects. npj Clean Water 9, 21 (2026)."
-  },
-  {
-    "objectID": "posts/2026-05-05-data-story-3/index.html#water-is-life",
-    "href": "posts/2026-05-05-data-story-3/index.html#water-is-life",
-    "title": "Water is Life",
-    "section": "Water is Life",
-    "text": "Water is Life\n\nIntroduction\nContaminants\nSociety and water\nThe way forward\nReferences"
-  },
-  {
-    "objectID": "posts/2026-05-05-data-story-4/index.html",
-    "href": "posts/2026-05-05-data-story-4/index.html",
-    "title": "Sewanee weather & climate change",
-    "section": "",
-    "text": "Click on the image to watch a video of the datastory\n\n\nWatch the video to learn how weather patterns in Sewanee, TN are being effected by climate change or explore the data for you self by ussing the shiny app in the github repo"
-  },
-  {
-    "objectID": "posts/2026-05-05-data-story-5/index.html",
-    "href": "posts/2026-05-05-data-story-5/index.html",
-    "title": "Arundinaria Wetland Success",
-    "section": "",
-    "text": "Video explaining how Shiny app was used to facilitate data collection\n\n\nThis study evaluates restoration efforts in Compartment 60 on the Domain of the University of the South in Sewanee, Tennessee, focusing on hill cane (Arundinaria appalachiana) and planted shortleaf pine (Pinus echinata). The site was shelterwood harvested in 2019, with prescribed burning applied in surrounding areas in 2025 to promote regeneration. Data were collected on overstory structure including tree height, basal area, and trees per acre, along with hill cane coverage and clump size and shortleaf pine growth. Correlation analyses showed that overstory variables had little to no relationship with hill cane coverage, indicating that canopy manipulation did not significantly influence its success. Observations suggested that hill cane may be more affected by soil and moisture conditions rather than overstory conditions. In contrast, shortleaf pine showed strong early survival and growth following planting. Overall, restoration efforts were unsuccessful at promoting hill cane through overstory manipulation but have been successful so far for shortleaf pine establishment.\nRead the full study here\nand check out the github repo here"
   }
 ]

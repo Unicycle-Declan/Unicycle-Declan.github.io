@@ -1,18 +1,15 @@
 ---
-title: "About"
+title: "About the author"
 image: profile.jpg
 about:
   template: jolla
   links:
-    - icon: twitter
-      text: Twitter
-      href: https://twitter.com
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com
     - icon: github
-      text: Github
-      href: https://github.com
+      href: https://github.com/Unicycle-Declan
+    - icon: linkedin
+      href: https://www.linkedin.com/in/declan-oberlies-4309b43a9/
+    - icon: instagram
+      href: https://www.instagram.com/unicycle_declan/
 ---
 
-About this blog
+I am a Natural Resource major at Sewanee: The university of the South. This blog is the result of a semesters worth of analyzing data with R. Over the semester I made 5 data stories about various topics of my interest such as forestry, hydrology, and sustainable development. I hope to continue to use my data analyzing and storytelling skills in the future to help answer scientific question and make informed decisions. 

@@ -3,19 +3,20 @@ project:
   output-dir: docs
   
 website:
-  title: "blog"
+  title: "Blog"
   navbar:
     right:
       - about.qmd
       - icon: github
-        href: https://github.com/
-      - icon: twitter
-        href: https://twitter.com
+        href: https://github.com/Unicycle-Declan
+      - icon: linkedin
+        href: https://www.linkedin.com/in/declan-oberlies-4309b43a9/
+      - icon: instagram
+        href: https://www.instagram.com/unicycle_declan/
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      - Pulse
     css: styles.css
 
 editor: visual
